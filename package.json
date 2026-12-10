@@ -1,0 +1,13 @@
+{
+  "name": "gh-failfocus-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Find the useful error in a failed GitHub Actions run",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
